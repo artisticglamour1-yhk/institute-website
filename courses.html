@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore our courses at My Institute: Cyber Security, AI, Digital Marketing, and more. Online and physical options available.">
+  <meta name="keywords" content="courses, cyber security, AI, digital marketing, training">
+  <title>Courses | My Institute</title>
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <div class="nav-container">
+      <div class="logo">
+        <svg class="logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" style="width: 40px; height: 40px; margin-right: 10px;">
+          <defs>
+            <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" style="stop-color:#1d4ed8;stop-opacity:1" />
+              <stop offset="100%" style="stop-color:#fbbf24;stop-opacity:1" />
+            </linearGradient>
+          </defs>
+          <rect x="20" y="30" width="60" height="40" rx="3" fill="none" stroke="url(#logoGradient)" stroke-width="2"/>
+          <line x1="50" y1="30" x2="50" y2="70" stroke="url(#logoGradient)" stroke-width="1.5"/>
+          <line x1="25" y1="40" x2="45" y2="40" stroke="url(#logoGradient)" stroke-width="1"/>
+          <line x1="25" y1="50" x2="45" y2="50" stroke="url(#logoGradient)" stroke-width="1"/>
+          <line x1="25" y1="60" x2="45" y2="60" stroke="url(#logoGradient)" stroke-width="1"/>
+          <line x1="55" y1="40" x2="75" y2="40" stroke="url(#logoGradient)" stroke-width="1"/>
+          <line x1="55" y1="50" x2="75" y2="50" stroke="url(#logoGradient)" stroke-width="1"/>
+          <line x1="55" y1="60" x2="75" y2="60" stroke="url(#logoGradient)" stroke-width="1"/>
+          <circle cx="50" cy="15" r="8" fill="url(#logoGradient)"/>
+        </svg>
+        <h2>My Institute</h2>
+      </div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="instructors.html">Instructors</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="wishlist.html"> Wishlist</a></li>
+        <li><a href="compare.html">Compare</a></li>
+        <li><a href="forum.html">Forum</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+      </ul>
+      <button id="dark-mode-toggle" style="background: none; border: none; color: white; font-size: 20px; cursor: pointer;">🌙</button>
+    </div>
+  </nav>
+
+  <section>
+    <div class="breadcrumb">
+      <a href="index.html">Home</a>
+      <span>/</span>
+      <a href="courses.html">Courses</a>
+    </div>
+    <h2>Our Courses</h2>
+    <input type="text" id="course-search" placeholder="Search courses..." style="padding: 10px; width: 100%; max-width: 400px; margin-bottom: 20px; border: 1px solid #d1d5db; border-radius: 8px;">
+
+    <div class="courses-grid" id="courses-container">
+      <div class="course" data-course="cyber">
+        <h3>Cyber Security (CER, ECSA, LPT)</h3>
+        <p>Learn cyber defense, ethical hacking concepts, and security testing skills.</p>
+        <p style="font-size: 12px; color: #6b7280;"><strong>Duration:</strong> 8 weeks | <strong>Fee:</strong> PKR 50,000</p>
+        <button class="view-details">View Details</button>
+      </div>
+
+      <div class="course">
+        <h3>Digital Forensics & Cyber Security</h3>
+        <p>Understand digital investigations, evidence handling, and cyber security practices.</p>
+      </div>
+
+      <div class="course">
+        <h3>Cloud Computing</h3>
+        <p>Learn modern cloud tools, deployment basics, and infrastructure concepts.</p>
+      </div>
+
+      <div class="course">
+        <h3>Artificial Intelligence</h3>
+        <p>Explore AI fundamentals, machine learning basics, and practical applications.</p>
+      </div>
+
+      <div class="course">
+        <h3>Network Administration</h3>
+        <p>Learn network setup, troubleshooting, configuration, and administration skills.</p>
+      </div>
+
+      <div class="course">
+        <h3>Digital Marketing & SEO</h3>
+        <p>Master social media marketing, SEO, content strategy, and online growth methods.</p>
+      </div>
+
+      <div class="course">
+        <h3>Graphic Designing & Video Editing</h3>
+        <p>Develop creative design, branding, editing, and visual communication skills.</p>
+      </div>
+
+      <div class="course">
+        <h3>Office Management</h3>
+        <p>Build practical skills in administration, communication, reporting, and coordination.</p>
+      </div>
+
+      <div class="course">
+        <h3>Office Automation</h3>
+        <p>Learn MS Office tools, documentation, spreadsheets, and workplace productivity.</p>
+      </div>
+
+      <div class="course">
+        <h3>Trading With Technical Analysis & Price-Action</h3>
+        <p>Understand charts, indicators, price action, and practical trading strategies.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer style="background: linear-gradient(135deg, #0f172a 0%, #1a1f35 100%); color: white; padding: 40px;">
+  <div style="max-width: 1200px; margin: 0 auto; text-align: center;">
+    <p style="color: #cbd5e1; margin-bottom: 10px;">© 2026 My Institute. All Rights Reserved. | <a href="privacy.html" style="color: #fbbf24;">Privacy Policy</a></p>
+    <p style="color: #cbd5e1;">Follow us: <a href="#" style="color: #fbbf24;">Facebook</a> | <a href="#" style="color: #fbbf24;">Twitter</a> | <a href="#" style="color: #fbbf24;">LinkedIn</a></p>
+  </div>
+</footer>
+
+<div id="course-modal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2 id="modal-title"></h2>
+    <p id="modal-description"></p>
+    <p><strong>Duration:</strong> 3 months</p>
+    <p><strong>Fee:</strong> PKR 50,000</p>
+    
+    <div class="reviews-section">
+      <h3>Course Reviews</h3>
+      
+      <div class="review-item">
+        <div class="review-header">
+          <span class="review-author">Ahmed Khan</span>
+          <span class="review-date">2 weeks ago</span>
+        </div>
+        <div style="color: #fbbf24; margin-bottom: 10px;">★★★★★</div>
+        <p class="review-text">Excellent course! The instructors are very knowledgeable and the course material is well-structured.</p>
+      </div>
+      
+      <div class="review-item">
+        <div class="review-header">
+          <span class="review-author">Fatima Ali</span>
+          <span class="review-date">1 month ago</span>
+        </div>
+        <div style="color: #fbbf24; margin-bottom: 10px;">★★★★☆</div>
+        <p class="review-text">Great learning experience. Highly recommend to anyone serious about professional development.</p>
+      </div>
+      
+      <div class="review-item">
+        <div class="review-header">
+          <span class="review-author">Hassan Raza</span>
+          <span class="review-date">2 months ago</span>
+        </div>
+        <div style="color: #fbbf24; margin-bottom: 10px;">★★★★★</div>
+        <p class="review-text">Best course I've taken. Very practical and applicable to real-world projects.</p>
+      </div>
+    </div>
+  </div>
+</div>
